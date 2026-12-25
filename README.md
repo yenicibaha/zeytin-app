@@ -1,8 +1,10 @@
-# Zeytin
+<p align="center"><img src="images/cover.png" alt="Zeytin: surprise bags of fresh food at the end of the day in Izmir"></p>
 
-A food rescue app for Izmir. Bakeries, cafes, restaurants and markets sell the fresh food left at the end of the day as low-price surprise bags.
+<p align="center"><b>Eat for less in Izmir, save good food.</b></p>
 
-**[Download on the App Store](https://apps.apple.com/tr/app/zeytin/id6844500250)** · iOS 15 or later · Turkish and English
+<p align="center"><a href="https://apps.apple.com/tr/app/zeytin/id6844500250">Download on the App Store</a> · <a href="#how-it-works">How it works</a> · <a href="#how-it-is-built">How it is built</a></p>
+
+A food rescue app for Izmir. Bakeries, cafes, restaurants and markets sell the fresh food left at the end of the day as low-price surprise bags. iOS 15 or later, in Turkish and English.
 
 The source code is private; this page shows the app.
 
