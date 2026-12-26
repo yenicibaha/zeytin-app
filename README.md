@@ -2,7 +2,7 @@
 
 <p align="center"><b>Eat for less in Izmir, save good food.</b></p>
 
-<p align="center"><a href="https://apps.apple.com/tr/app/zeytin/id6844500250">Download on the App Store</a> · <a href="#how-it-works">How it works</a> · <a href="#how-it-is-built">How it is built</a></p>
+<p align="center"><a href="https://apps.apple.com/tr/app/zeytin/id6844500250">Download on the App Store</a> · <a href="https://zeytin.app">zeytin.app</a> · <a href="https://israfet.me">israfet.me</a> · <a href="#how-it-works">How it works</a> · <a href="#how-it-is-built">How it is built</a></p>
 
 A food rescue app for Izmir. Bakeries, cafes, restaurants and markets sell the fresh food left at the end of the day as low-price surprise bags. iOS 15 or later, in Turkish and English.
 
